@@ -81,36 +81,106 @@
   },
   "placements": {
     "memivo": [
-      "pairly",
+      "duowall",
       "huecheck",
       "countup",
       "dawnsum",
-      "unmark",
-      "duowall"
+      "subsnap",
+      "pairly",
+      "unmark"
     ],
     "huecheck": [
-      "pairly",
-      "memivo",
+      "duowall",
       "countup",
       "dawnsum",
-      "unmark",
-      "duowall"
+      "subsnap",
+      "pairly",
+      "memivo",
+      "unmark"
     ],
     "countup": [
-      "pairly",
-      "memivo",
+      "duowall",
       "huecheck",
       "dawnsum",
-      "unmark",
-      "duowall"
+      "subsnap",
+      "pairly",
+      "memivo",
+      "unmark"
     ],
     "angrymath": [
-      "pairly",
+      "duowall",
+      "huecheck",
       "countup",
-      "memivo",
       "dawnsum",
-      "unmark",
-      "duowall"
+      "subsnap",
+      "pairly",
+      "memivo",
+      "unmark"
+    ],
+    "milestones": [
+      "duowall",
+      "huecheck",
+      "countup",
+      "dawnsum",
+      "subsnap",
+      "pairly",
+      "memivo",
+      "unmark"
+    ],
+    "noisenest": [
+      "duowall",
+      "huecheck",
+      "countup",
+      "dawnsum",
+      "subsnap",
+      "pairly",
+      "memivo",
+      "unmark"
+    ],
+    "subsnap": [
+      "duowall",
+      "huecheck",
+      "countup",
+      "dawnsum",
+      "pairly",
+      "memivo",
+      "unmark"
+    ],
+    "dawnsum": [
+      "duowall",
+      "huecheck",
+      "countup",
+      "subsnap",
+      "pairly",
+      "memivo",
+      "unmark"
+    ],
+    "unmark": [
+      "duowall",
+      "huecheck",
+      "countup",
+      "dawnsum",
+      "subsnap",
+      "pairly",
+      "memivo"
+    ],
+    "pairly": [
+      "duowall",
+      "huecheck",
+      "countup",
+      "dawnsum",
+      "subsnap",
+      "memivo",
+      "unmark"
+    ],
+    "duowall": [
+      "huecheck",
+      "countup",
+      "dawnsum",
+      "subsnap",
+      "pairly",
+      "memivo",
+      "unmark"
     ]
   }
 }
