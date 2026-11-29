@@ -81,35 +81,35 @@
   },
   "placements": {
     "memivo": [
+      "pairly",
       "huecheck",
       "countup",
       "dawnsum",
       "unmark",
-      "pairly",
       "duowall"
     ],
     "huecheck": [
+      "pairly",
       "memivo",
       "countup",
       "dawnsum",
       "unmark",
-      "pairly",
       "duowall"
     ],
     "countup": [
+      "pairly",
       "memivo",
       "huecheck",
       "dawnsum",
       "unmark",
-      "pairly",
       "duowall"
     ],
     "angrymath": [
+      "pairly",
       "countup",
       "memivo",
       "dawnsum",
       "unmark",
-      "pairly",
       "duowall"
     ]
   }
