@@ -84,26 +84,26 @@
       "duowall",
       "huecheck",
       "countup",
+      "pairly",
       "dawnsum",
       "subsnap",
-      "pairly",
       "unmark"
     ],
     "huecheck": [
       "duowall",
       "countup",
+      "pairly",
       "dawnsum",
       "subsnap",
-      "pairly",
       "memivo",
       "unmark"
     ],
     "countup": [
       "duowall",
       "huecheck",
+      "pairly",
       "dawnsum",
       "subsnap",
-      "pairly",
       "memivo",
       "unmark"
     ],
@@ -111,9 +111,9 @@
       "duowall",
       "huecheck",
       "countup",
+      "pairly",
       "dawnsum",
       "subsnap",
-      "pairly",
       "memivo",
       "unmark"
     ],
@@ -121,9 +121,9 @@
       "duowall",
       "huecheck",
       "countup",
+      "pairly",
       "dawnsum",
       "subsnap",
-      "pairly",
       "memivo",
       "unmark"
     ],
@@ -131,9 +131,9 @@
       "duowall",
       "huecheck",
       "countup",
+      "pairly",
       "dawnsum",
       "subsnap",
-      "pairly",
       "memivo",
       "unmark"
     ],
@@ -141,8 +141,8 @@
       "duowall",
       "huecheck",
       "countup",
-      "dawnsum",
       "pairly",
+      "dawnsum",
       "memivo",
       "unmark"
     ],
@@ -150,8 +150,8 @@
       "duowall",
       "huecheck",
       "countup",
-      "subsnap",
       "pairly",
+      "subsnap",
       "memivo",
       "unmark"
     ],
@@ -159,9 +159,9 @@
       "duowall",
       "huecheck",
       "countup",
+      "pairly",
       "dawnsum",
       "subsnap",
-      "pairly",
       "memivo"
     ],
     "pairly": [
@@ -176,9 +176,9 @@
     "duowall": [
       "huecheck",
       "countup",
+      "pairly",
       "dawnsum",
       "subsnap",
-      "pairly",
       "memivo",
       "unmark"
     ]

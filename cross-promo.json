@@ -1,5 +1,12 @@
 [
   {
+    "id": "duowall",
+    "name": "Duo Wall",
+    "tagline": "Wallpapers made for both screens of your foldable iPhone.",
+    "iconURL": "https://raw.githubusercontent.com/ProAppsFactory/public-assets/main/icons/duowall.png",
+    "appStoreURL": "https://apps.apple.com/us/app/id6826853137"
+  },
+  {
     "id": "huecheck",
     "name": "Hue Check",
     "tagline": "Point your camera at anything and get its exact color.",
@@ -12,6 +19,27 @@
     "tagline": "Count anything with a tap, from your Watch, widgets or Lock Screen.",
     "iconURL": "https://raw.githubusercontent.com/ProAppsFactory/public-assets/main/icons/countup-dial.png",
     "appStoreURL": "https://apps.apple.com/us/app/id6777696578"
+  },
+  {
+    "id": "pairly",
+    "name": "Pairly",
+    "tagline": "Turn your own photos into a memory match game.",
+    "iconURL": "https://raw.githubusercontent.com/ProAppsFactory/public-assets/main/icons/pairly.png",
+    "appStoreURL": "https://apps.apple.com/us/app/id6823949046"
+  },
+  {
+    "id": "dawnsum",
+    "name": "MathBell",
+    "tagline": "Solve a math puzzle to silence your alarm and wake up for real.",
+    "iconURL": "https://raw.githubusercontent.com/ProAppsFactory/public-assets/main/icons/mathbell.png",
+    "appStoreURL": "https://apps.apple.com/us/app/id6818749420"
+  },
+  {
+    "id": "subsnap",
+    "name": "SubSnap",
+    "tagline": "Catch subscriptions before they renew. No bank link needed.",
+    "iconURL": "https://raw.githubusercontent.com/ProAppsFactory/public-assets/main/icons/subsnap.png",
+    "appStoreURL": "https://apps.apple.com/us/app/id6786732038"
   },
   {
     "id": "memivo",
@@ -28,25 +56,11 @@
     "appStoreURL": "https://apps.apple.com/us/app/id6778199024"
   },
   {
-    "id": "subsnap",
-    "name": "SubSnap",
-    "tagline": "Catch subscriptions before they renew. No bank link needed.",
-    "iconURL": "https://raw.githubusercontent.com/ProAppsFactory/public-assets/main/icons/subsnap.png",
-    "appStoreURL": "https://apps.apple.com/us/app/id6786732038"
-  },
-  {
     "id": "angrymath",
     "name": "Angry Math: True or False",
     "tagline": "Beat the clock with fast true-or-false math.",
     "iconURL": "https://raw.githubusercontent.com/ProAppsFactory/public-assets/main/icons/angrymath-2.0.0.png",
     "appStoreURL": "https://apps.apple.com/us/app/id6765843459"
-  },
-  {
-    "id": "dawnsum",
-    "name": "MathBell",
-    "tagline": "Solve a math puzzle to silence your alarm and wake up for real.",
-    "iconURL": "https://raw.githubusercontent.com/ProAppsFactory/public-assets/main/icons/mathbell.png",
-    "appStoreURL": "https://apps.apple.com/us/app/id6818749420"
   },
   {
     "id": "unmark",
@@ -61,19 +75,5 @@
     "tagline": "Soothing brown noise to help you sleep, focus and unwind.",
     "iconURL": "https://raw.githubusercontent.com/ProAppsFactory/public-assets/main/icons/noisenest.png",
     "appStoreURL": "https://apps.apple.com/us/app/id6786730181"
-  },
-  {
-    "id": "pairly",
-    "name": "Pairly",
-    "tagline": "Turn your own photos into a memory match game.",
-    "iconURL": "https://raw.githubusercontent.com/ProAppsFactory/public-assets/main/icons/pairly.png",
-    "appStoreURL": "https://apps.apple.com/us/app/id6823949046"
-  },
-  {
-    "id": "duowall",
-    "name": "Duo Wall",
-    "tagline": "Wallpapers made for both screens of your foldable iPhone.",
-    "iconURL": "https://raw.githubusercontent.com/ProAppsFactory/public-assets/main/icons/duowall.png",
-    "appStoreURL": "https://apps.apple.com/us/app/id6826853137"
   }
 ]
