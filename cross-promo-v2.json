@@ -80,6 +80,19 @@
     }
   },
   "placements": {
+    "default": [
+      "duowall",
+      "huecheck",
+      "countup",
+      "pairly",
+      "dawnsum",
+      "subsnap",
+      "memivo",
+      "unmark",
+      "angrymath",
+      "milestones",
+      "noisenest"
+    ],
     "memivo": [
       "duowall",
       "huecheck",
@@ -178,9 +191,11 @@
       "countup",
       "pairly",
       "dawnsum",
-      "subsnap",
       "memivo",
-      "unmark"
+      "unmark",
+      "angrymath",
+      "milestones",
+      "noisenest"
     ]
   }
 }

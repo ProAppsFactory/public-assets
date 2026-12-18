@@ -174,10 +174,14 @@ def main():
         check_id(app["appStoreId"], f"v2/{slug}", app["name"])
         check_icon(ROOT / app["icon"], f"v2/{slug}")
 
+    # "default" is the shared list for any app without its own entry; each
+    # app drops itself from it, so it may name every app.
     for src, targets in sorted(v2["placements"].items()):
-        if src not in v2["apps"]:
+        if src == "default":
+            pass
+        elif src not in v2["apps"]:
             fail(f"v2/placements: source {src} is not in the catalogue")
-        if src in targets:
+        elif src in targets:
             fail(f"v2/placements: {src} promotes itself")
         for t in targets:
             if t not in v2["apps"]:
