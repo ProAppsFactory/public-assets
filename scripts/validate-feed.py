@@ -28,6 +28,8 @@ LOOKUP_ATTEMPTS = 3
 # vacuous success. These are the counts as of the last deliberate edit to
 # either feed; shrinking the catalogue on purpose means editing these too.
 MIN_LEGACY_ENTRIES = 5
+# Apps with their own list that have no store page yet. Remove one when it joins "apps".
+NOT_IN_STORE_YET = {"phototv"}
 MIN_V2_APPS = 6
 
 # The legacy decoder declares all five fields non-optional and decodes the
@@ -179,7 +181,7 @@ def main():
     for src, targets in sorted(v2["placements"].items()):
         if src == "default":
             pass
-        elif src not in v2["apps"]:
+        elif src not in v2["apps"] and src not in NOT_IN_STORE_YET:
             fail(f"v2/placements: source {src} is not in the catalogue")
         elif src in targets:
             fail(f"v2/placements: {src} promotes itself")
