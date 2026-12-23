@@ -196,6 +196,14 @@
       "angrymath",
       "milestones",
       "noisenest"
+    ],
+    "phototv": [
+      "duowall",
+      "huecheck",
+      "countup",
+      "dawnsum",
+      "unmark",
+      "pairly"
     ]
   }
 }
