@@ -204,6 +204,14 @@
       "dawnsum",
       "unmark",
       "pairly"
+    ],
+    "wallauto": [
+      "duowall",
+      "huecheck",
+      "countup",
+      "dawnsum",
+      "unmark",
+      "pairly"
     ]
   }
 }

@@ -29,7 +29,7 @@ LOOKUP_ATTEMPTS = 3
 # either feed; shrinking the catalogue on purpose means editing these too.
 MIN_LEGACY_ENTRIES = 5
 # Apps with their own list that have no store page yet. Remove one when it joins "apps".
-NOT_IN_STORE_YET = {"phototv"}
+NOT_IN_STORE_YET = {"phototv", "wallauto"}
 MIN_V2_APPS = 6
 
 # The legacy decoder declares all five fields non-optional and decodes the
